@@ -19,9 +19,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 751e1826ed53df7522418e50a206f0fe622256a4
+source-git-commit: 49b72521720b6beccad9988379f154ee8074257e
 workflow-type: tm+mt
-source-wordcount: '3546'
+source-wordcount: '3617'
 ht-degree: 42%
 ---
 # 번역 프로젝트 관리{#managing-translation-projects}
@@ -187,6 +187,12 @@ AEM은 번역 작업이 콘텐츠의 초기 작업을 위해 생성되는지 또
    ![chlimage_1-249](assets/chlimage_1-249.png)
 
 페이지 및/또는 에셋이 번역 작업에 추가됩니다.
+
+>[!TIP]
+>
+>이 방법을 사용하면 페이지/자산과 그 하위 항목이 프로젝트에 추가됩니다. 콘텐츠 계층 구조에 하위 페이지가 없는 페이지를 추가하려면 **자산/페이지(하위 페이지 제외)**&#x200B;를 선택하십시오.
+>
+>이 옵션이 참조된 리소스를 반드시 제외하는 것은 아닙니다. 언어 사본을 만들 때 참조된 에셋 및 경험 조각을 번역 작업에 포함할 수 있습니다. 따라서 페이지 및 에셋 수가 선택한 페이지 수를 초과할 수 있습니다.
 
 ## 번역 작업에 i18n 사전 추가 {#adding-i-n-dictionaries-to-a-translation-job}
 
@@ -389,7 +395,7 @@ AEM은 번역 작업이 콘텐츠의 초기 작업을 위해 생성되는지 또
 1. **사이트** 콘솔에서 비교할 언어 사본으로 이동합니다.
 1. **[참조](/help/sites-authoring/basic-handling.md#references)** 패널을 엽니다.
 1. **사본** 제목에서 **언어 사본**&#x200B;을 선택합니다.
-1. 특정 언어 사본을 선택하면 기본에 비교&#x200B;**또는 &#x200B;** 이전 버전에 비교**해당하는 경우)를 클릭할 수 있습니다.
+1. 특정 언어 사본을 선택하면 기본에 비교**또는 **이전 버전에 비교**해당하는 경우)를 클릭할 수 있습니다.
 
    ![chlimage_1-37](assets/chlimage_1-37.jpeg)
 
