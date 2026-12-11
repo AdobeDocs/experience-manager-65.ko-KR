@@ -35,7 +35,7 @@ ht-degree: 17%
 | 버전 | 6.5.25.0 |
 | 유형 | 서비스 팩 릴리스 |
 | 날짜 | 2026년 6월 10일 |
-| 다운로드 URL | [최신 AEM Forms 릴리스](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html) |
+| 다운로드 URL | [최신 AEM Forms 릴리스](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ko) |
 
 >[!NOTE]
 >
@@ -72,7 +72,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 기존 환경의 백업 수행
 
-1. [Adobe CRX 저장소, 데이터베이스 스키마 및 GDS(전역 문서 저장소)](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)를 백업합니다.
+1. [Adobe CRX 저장소, 데이터베이스 스키마 및 GDS(전역 문서 저장소)](https://experienceleague.adobe.com/ko/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)를 백업합니다.
 1. &lt;*AEM_forms_root*>/deploy 폴더를 백업합니다.
 
 >[!NOTE]
@@ -203,7 +203,7 @@ JEE 서비스 팩 26 패치 136의 AEM Forms을 사용하는 WebLogic에서 GUI 
 * 서버가 온라인 상태일 때 패키지를 `../crx-quickstart/install` 폴더에 넣습니다.
 패키지가 자동으로 설치됩니다.
 
-* 패키지 관리자에서 [HTTP API 사용](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). 중첩된 패키지가 설치되도록 `cmd=install&recursive=true`을(를) 사용합니다.
+* 패키지 관리자에서 [HTTP API 사용](https://experienceleague.adobe.com/ko/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). 중첩된 패키지가 설치되도록 `cmd=install&recursive=true`을(를) 사용합니다.
 
   >[!NOTE]
   >
@@ -237,7 +237,7 @@ JEE 서비스 팩 26 패치 136의 AEM Forms을 사용하는 WebLogic에서 GUI 
 
 +++&#x200B;1. 기존 환경의 백업 수행
 
-1. [Adobe CRX 저장소 및 데이터베이스 스키마](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)를 백업합니다.
+1. [Adobe CRX 저장소 및 데이터베이스 스키마](https://experienceleague.adobe.com/ko/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)를 백업합니다.
 
 >[!NOTE]
 >
@@ -268,7 +268,7 @@ JEE 서비스 팩 26 패치 136의 AEM Forms을 사용하는 WebLogic에서 GUI 
 1. 인스턴스가 업데이트 모드에 있는 경우(인스턴스가 이전 버전에서 업데이트된 경우) 설치 전에 인스턴스를 다시 시작하십시오. Adobe은 인스턴스의 현재 가동 시간이 높을 경우 다시 시작할 것을 권장합니다.
 1. 설치하기 전에 [!DNL Experience Manager] 인스턴스의 스냅숏 또는 새 백업을 만듭니다.
 1. [소프트웨어 배포](https://experienceleague.adobe.com/ko/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)에서 서비스 팩을 다운로드합니다. <!-- UPDATE FOR EACH NEW RELEASE -->
-1. 패키지 관리자를 연 다음 **[!UICONTROL 패키지 업로드]**&#x200B;를 선택하여 패키지를 업로드합니다. 자세한 내용은 [패키지 관리자](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)를 참조하세요.
+1. 패키지 관리자를 연 다음 **[!UICONTROL 패키지 업로드]**&#x200B;를 선택하여 패키지를 업로드합니다. 자세한 내용은 [패키지 관리자](https://experienceleague.adobe.com/ko/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)를 참조하세요.
 1. 패키지를 선택한 다음 **[!UICONTROL 설치]**&#x200B;를 선택합니다.
 
 **자동 설치**
@@ -276,7 +276,7 @@ JEE 서비스 팩 26 패치 136의 AEM Forms을 사용하는 WebLogic에서 GUI 
 [!DNL Experience Manager] 서비스 팩을 자동으로 설치하는 데 사용할 수 있는 두 가지 방법이 있습니다.<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * 서버가 온라인 상태일 때 패키지를 `../crx-quickstart/install` 폴더에 넣습니다. 패키지가 자동으로 설치됩니다.
-* 패키지 관리자에서 [HTTP API 사용](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). 중첩된 패키지가 설치되도록 `cmd=install&recursive=true`을(를) 사용합니다.
+* 패키지 관리자에서 [HTTP API 사용](https://experienceleague.adobe.com/ko/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager). 중첩된 패키지가 설치되도록 `cmd=install&recursive=true`을(를) 사용합니다.
 
   >[!NOTE]
   >
